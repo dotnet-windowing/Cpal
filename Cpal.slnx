@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Cpal/Cpal.csproj" />
+  <Project Path="examples/BeepOutput/BeepOutput.csproj" />
+  <Project Path="examples/EnumerateDevices/EnumerateDevices.csproj" />
+  <Project Path="examples/InputMeter/InputMeter.csproj" />
+  <Project Path="examples/LoopbackCapture/LoopbackCapture.csproj" />
+</Solution>
